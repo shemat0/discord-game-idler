@@ -8,6 +8,14 @@ Discord Game Idler is an experimental Windows tool intended to boost tracked pla
 
 Light and dark themes are available in the same client through **Theme**, next to **Language**. The default is dark; warnings use amber in dark mode and brown in light mode.
 
+## Risk of Discord enforcement
+
+**Using this app to simulate Discord Quest completion and obtain Orbs violates Discord's policies and may result in enforcement against your account.** Discord prohibits using spoofed applications or other tools to obtain rewards without actually completing the required activity.
+
+Discord may restrict access to Quests and rewards or take other action against your account. Discord determines any enforcement measures. If you use the app in this way, you accept the risk of consequences; the developer does not guarantee account safety or reward eligibility.
+
+See [Discord's Platform Manipulation Policy](https://discord.com/safety/platform-manipulation-policy-explainer).
+
 ## Download and run
 
 From the [latest release](https://github.com/shemat0/discord-game-idler/releases/latest) of [shemat0/discord-game-idler](https://github.com/shemat0/discord-game-idler), download `DiscordGameIdler-<version>-Windows-x64.zip`, extract it, and open `DiscordGameIdler.exe`. Windows 10/11 x64 is supported. Python and the compact native Windows helper are bundled. Stop and close an older version before opening the new one.
